@@ -1,16 +1,14 @@
-## Hi there 👋
+# Cynthethic
 
-<!--
-**Cynthethic/Cynthethic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+24 years old  
+Hobby developer  
+Working primarily with C and C++  
+Currently developing **Exus**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## GitHub Statistics
+
+![Cynthethic's GitHub stats](https://github-readme-stats.vercel.app/api?username=Cynthethic&show_icons=true&theme=dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Cynthethic&layout=compact&theme=dark&hide_border=true)
